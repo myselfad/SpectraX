@@ -5,6 +5,8 @@ SpectraX turns the 10 m blue, green, red and near-infrared bands into a 2.5 m gr
 
 *Resolution without reliability is not intelligence.*
 
+A personal project by [myselfad](https://github.com/myselfad), inspired by a Smart India Hackathon problem statement on satellite image super-resolution. Built with AI-assisted development.
+
 ## Results
 
 349 real Sentinel-2 regions in 71 map tiles the model never saw:
