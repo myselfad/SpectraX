@@ -1,0 +1,13 @@
+.venv
+/data
+/runs
+/storage
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+*.egg-info/
+.claude/

@@ -1,0 +1,34 @@
+[
+  {
+    "name": "farm_roads",
+    "title": "Farmland and roads",
+    "description": "Highway curve, tracks and crop fields",
+    "s2_id": "S2A_MSIL2A_20200710T165901_N0214_R069_T15SVD_20200710T212015",
+    "lon": -92.9636,
+    "lat": 39.0782
+  },
+  {
+    "name": "forest_village",
+    "title": "Village in forest",
+    "description": "Houses along a road, dense canopy",
+    "s2_id": "S2A_MSIL2A_20190801T153911_N0213_R011_T18TXQ_20190801T201118",
+    "lon": -73.4658,
+    "lat": 44.8178
+  },
+  {
+    "name": "pivot_fields",
+    "title": "Circular irrigation",
+    "description": "Pivot fields and a straight road",
+    "s2_id": "S2A_MSIL2A_20210629T181921_N0300_R127_T12TVM_20210629T224307",
+    "lon": -111.3461,
+    "lat": 42.4444
+  },
+  {
+    "name": "desert_channels",
+    "title": "Desert channels",
+    "description": "Dry terrain with little vegetation",
+    "s2_id": "S2B_MSIL2A_20200523T182919_N0214_R027_T11SMU_20200523T230158",
+    "lon": -116.8855,
+    "lat": 34.7195
+  }
+]

@@ -1,0 +1,14 @@
+# Full SwinIR-M on a 16 GB CUDA GPU (Kaggle T4/P100, Colab). Resume across sessions with --resume.
+name: gpu_full
+seed: 7
+cache: data/cache
+init_from: data/raw/swinir/001_classicalSR_DF2K_s64w8_SwinIR-M_x4.pth
+model: {in_chans: 4, embed_dim: 180, depths: [6, 6, 6, 6, 6, 6], heads: 6, drop_path: 0.1}
+batch: 8
+patch: 48
+synthetic_fraction: 0.3
+lr: 2.0e-4
+warmup: 500
+max_steps: 100000
+val_every: 2000
+amp: true

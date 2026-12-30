@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@import "@fontsource-variable/archivo";
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  color-scheme: light;
+  --ground: #edf0f1; --sheet: #ffffff; --line: #d5dcdf; --ink: #14232b; --soft: #52646d;
+  --accent: #06424d; --accent-hover: #0a5c6b; --on-accent: #ffffff;
+  --teal: #00789a; --rust: #c8602a; --bad: #a3271c; --good: #1f7a4a;
+  --high: #06424d; --mid: #69b0bb; --low: #c8602a;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ground: #0e161c; --sheet: #16212a; --line: #2c3b45; --ink: #e4ecef; --soft: #9fb1ba;
+  --accent: #8fd0dd; --accent-hover: #b0e2ec; --on-accent: #0b2229;
+  --teal: #2f9fc4; --rust: #d9733c; --bad: #f0978c; --good: #6cc896;
+  --high: #a5dfe9; --mid: #3f8896; --low: #d9733c;
+}
+
+@theme inline {
+  --font-sans: "Archivo Variable", system-ui, sans-serif;
+  --color-ground: var(--ground); --color-sheet: var(--sheet); --color-line: var(--line);
+  --color-ink: var(--ink); --color-soft: var(--soft); --color-teal: var(--teal); --color-rust: var(--rust);
+  --color-bad: var(--bad); --color-good: var(--good);
+  --color-accent: var(--accent); --color-accent-hover: var(--accent-hover); --color-on-accent: var(--on-accent);
+}
+
+@layer base {
+  body { @apply bg-ground text-ink text-[15px] leading-normal antialiased; font-variant-numeric: tabular-nums; }
+  button, select, summary, [role="slider"] { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+  h1, h2, h3 { text-wrap: balance; }
+}
+
+@utility card { @apply rounded-md border border-line bg-sheet; }
+@utility btn { @apply inline-flex items-center justify-center rounded-md border border-line bg-sheet px-3 py-1.5 text-sm font-medium whitespace-nowrap hover:border-soft disabled:cursor-not-allowed disabled:opacity-50; }
+@utility btn-main { @apply inline-flex items-center justify-center rounded-md bg-accent px-4 py-2 font-semibold text-on-accent whitespace-nowrap hover:bg-accent-hover disabled:cursor-not-allowed disabled:opacity-50; }
+@utility field { @apply w-full rounded-md border border-line bg-sheet px-2.5 py-1.5 text-sm; }
+
+.leaflet-container { background: var(--ground); font: inherit; z-index: 0; }
+.leaflet-container .leaflet-control-attribution { background: var(--sheet); color: var(--soft); font-size: 11px; }
+.leaflet-container .leaflet-control-attribution a { color: var(--soft); }
+.leaflet-bar a, .leaflet-bar a:hover { background: var(--sheet); color: var(--ink); border-color: var(--line); }
+/* street tiles only exist in a light style: invert lightness, then rotate hues back */
+:root[data-theme="dark"] .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.85) saturate(0.6); }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
